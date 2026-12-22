@@ -1604,6 +1604,14 @@
     "featured": false
   },
   {
+    "name": "Laogui Tools",
+    "url": "https://www.laogui.site/",
+    "description": "160+ client-side developer, PDF, image, and hardware utilities running locally in the browser with WebAssembly engines and offline PWA support.",
+    "category": "Developer Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "name": "Filenoodle",
     "url": "https://filenoodle.com/",
     "description": "Free browser-based tools to merge, compress, split, convert and sign PDFs, edit images and handle everyday file tasks, with no uploads, account or ads.",
